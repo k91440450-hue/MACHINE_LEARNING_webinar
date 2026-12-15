@@ -1,0 +1,47 @@
+[
+	{
+		"student_id": 1,
+		"name": "Aarav Sharma",
+		"marks": { "math": 78, "science": 85, "english": 72 },
+		"total_marks": 235,
+		"maximum_marks": 300,
+		"percentage": 78.33,
+		"result": "Pass"
+	},
+	{
+		"student_id": 2,
+		"name": "Mia Patel",
+		"marks": { "math": 92, "science": 88, "english": 95 },
+		"total_marks": 275,
+		"maximum_marks": 300,
+		"percentage": 91.67,
+		"result": "Pass"
+	},
+	{
+		"student_id": 3,
+		"name": "Noah Williams",
+		"marks": { "math": 34, "science": 41, "english": 38 },
+		"total_marks": 113,
+		"maximum_marks": 300,
+		"percentage": 37.67,
+		"result": "Fail"
+	},
+	{
+		"student_id": 4,
+		"name": "Sophia Chen",
+		"marks": { "math": 67, "science": 59, "english": 74 },
+		"total_marks": 200,
+		"maximum_marks": 300,
+		"percentage": 66.67,
+		"result": "Pass"
+	},
+	{
+		"student_id": 5,
+		"name": "Ethan Brooks",
+		"marks": { "math": 28, "science": 33, "english": 52 },
+		"total_marks": 113,
+		"maximum_marks": 300,
+		"percentage": 37.67,
+		"result": "Fail"
+	}
+]
